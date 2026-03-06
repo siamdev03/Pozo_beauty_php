@@ -1,0 +1,155 @@
+body {
+    background-color: #212121;
+    
+}
+
+.text-danger {
+    color: rgb(255, 108, 141) !important;
+}
+
+.border-secondary {
+    border-color: #444 !important; 
+}
+
+.small {
+    font-size: 0.85rem;
+    font-weight: 300;
+}
+.custom-box {
+    border: 1px solid #555; 
+    color: #fff;
+    padding: 2px 12px;
+    font-size: 0.8rem;
+    font-weight: 300;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.custom-box:hover {
+    border-color: #e91e63; 
+    color: #e91e63;
+}
+
+
+.fs-5 {
+    font-family: Arial, sans-serif;
+    letter-spacing: -1px;
+}
+/* Navbar Container */
+.main-navbar {
+    background-color: #1a1a1a !important; /* Match the dark theme */
+}
+
+/* Nav Links */
+.main-navbar .nav-link {
+    padding: 15px 40px; /* Adjust thickness of the bar */
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    font-family: 'Georgia', serif; /* Use a serif font like the image */
+    transition: 0.3s ease;
+}
+
+/* Vertical Border Color */
+.border-secondary {
+    border-color: #444 !important; 
+}
+
+/* Active/Hover Pink Color */
+.text-pink {
+    color: #e91e63 !important; /* Vani's Pink */
+}
+
+/* Hover Effect */
+.main-navbar .nav-link:hover {
+    color: #e91e63 !important;
+}
+
+/* Remove border-end from the very last item for cleanliness */
+.nav-item:last-child {
+    border-right: none !important;
+}
+
+.hero-slide {
+    height: 600px; 
+    background-color: #000;
+    position: relative;
+}
+
+.hero-slide img {
+    height: 100%;
+    object-fit: cover; 
+    opacity: 0.8;
+}
+
+
+.carousel-caption {
+    bottom: 25% !important;
+    left: 10% !important;
+    z-index: 10;
+}
+
+
+.serif-font {
+    font-family: 'Georgia', serif;
+}
+
+
+.btn-pink {
+    background-color: #f76b8a; 
+    color: white;
+    text-transform: capitalize;
+    font-size: 14px;
+    letter-spacing: 1px;
+    border: none;
+}
+
+.btn-pink:hover {
+    background-color: #e91e63;
+    color: white;
+}
+
+
+.carousel-caption h1, .carousel-caption p {
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+body {
+            background-color: #212121;
+            color: white;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Top Header Styles */
+        .custom-box {
+            border: 1px solid #555;
+            color: #fff;
+            padding: 2px 12px;
+            font-size: 0.8rem;
+            font-weight: 300;
+            text-transform: uppercase;
+            cursor: pointer;
+        }
+
+        /* Navbar Styles */
+        .main-navbar .nav-link {
+            padding: 15px 40px;
+            font-size: 14px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            font-family: 'Georgia', serif;
+            transition: 0.3s ease;
+        }
+        .text-pink {
+            color: #e91e63 !important;
+        }
+        .main-navbar .nav-link:hover {
+            color: #e91e63 !important;
+        }
+
+        /* Slider Styles */
+        .carousel-item img {
+            height: 600px;
+            object-fit: cover;
+        }
